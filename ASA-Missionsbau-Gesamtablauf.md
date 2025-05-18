@@ -14,8 +14,31 @@ Wird die Mission genehmigt und wurde sich im Groben mit der Modpackververwaltung
 * Der Missionsname folgt dabei dem entsprechenden Beispielbild. 
 > asa_niki_16052025_scharlachrot_v3_1 (Kürzel_Missionsersteller_DatumderMission_Name_VersioninderKampagne_Arbeitsversion)
 ![image](https://github.com/user-attachments/assets/10c8eef5-3a57-4ca8-a1a1-6e35d5634417)
+* Nach dem Abspeichern und Anlegen der Mission sind die folgenden Module in einer der Ecken der Karte zu platzieren.
+1. Require CBA
+2. Szenario-Name
+3. Datum
+4. ACRE-Module
+5. Game-Master (Zeus)
+> Wenn in der Mission Zivilisten verwendet werden sollen, ist sich dafür mit NIKI betreffend Einstellung und Anpassung an die Klimazonen und Kulturkreise zu wenden. Sind in der Mission keine Zivilisten geplant, so muss nur eine Exclusion Zone als Modul gesetzt werden und diese mit einem Auslöser verbunden werden, der die gesamte Karte abdeckt. 
+### Einrichtung Logistikmenü
 
-*
+Auf der Karte ist ein Marker zu platzieren, der "Leer" oder "Empty" heißt. Dieser Marker bekommt folgende Variable `supplyCrateSpawn`.
+![image](https://github.com/user-attachments/assets/b8607321-5dd6-4f60-bbf5-45b6a9d673b2)
+
+Nach dem Platzieren des Markers ist die Logibox auf einer WLP zu setzen (siehe hierzu Steam Workshop Composition). Diese erhalten dabei den folgenden Inhalt.
+Variablenname `logibox`
+Init Feld `_logiMenu = this addAction["Access logistics Point", "gozLogiPoint\logisticpoint.sqf", [], 1.5, true, true, "", "true", 10]`
+![image](https://github.com/user-attachments/assets/fad4d199-e4c3-4d1d-9fbf-ec419937c351)
+
+Der Respawn ist mit folgenden Einstellungen anzulegen und in der Nähe des Logistikpunktes zu platzieren.
+![image](https://github.com/user-attachments/assets/68661dfa-ca5a-4d1e-99ae-d06a530517b2)
+
+Für das Platzieren des Arsenalmenüs ist über den Spawn ein Auslöser zu setzen, der den Variablenname `arsenalArea` erhält.
+Nachdem die technischen Anforderungen erfolgt sind, müssen nun die einzelnen Einheiten und Ihre Spawnpositionen festgelegt werden. Dafür finden sich bei den Gruppen alle Einheiten. Die Fahrzeuge sind anschließend separat in der Nähe dieser zu platzieren. 
+![image](https://github.com/user-attachments/assets/3ffc9605-c7cf-4464-a6c9-62bd58a32f37)
+
+
 https://github.com/asa-niki/asa_mission_template
 
 **Star Wars**

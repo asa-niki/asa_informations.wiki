@@ -36,8 +36,23 @@ Der Respawn ist mit folgenden Einstellungen anzulegen und in der Nähe des Logis
 
 Für das Platzieren des Arsenalmenüs ist über den Spawn ein Auslöser zu setzen, der den Variablenname `arsenalArea` erhält.
 Nachdem die technischen Anforderungen erfolgt sind, müssen nun die einzelnen Einheiten und Ihre Spawnpositionen festgelegt werden. Dafür finden sich bei den Gruppen alle Einheiten. Die Fahrzeuge sind anschließend separat in der Nähe dieser zu platzieren. 
+Die Gamemaster existieren als Gruppe nicht, hierfür einfach Alpha nochmal platzieren und umbenennen.
+
 ![image](https://github.com/user-attachments/assets/3ffc9605-c7cf-4464-a6c9-62bd58a32f37)
 
+Die Umbenennung der einzelnen Einheiten geschieht mit Hilfe des Lobby Managers im Reiter Werkzeuge. 
+Pro Squad Muss der Grupüpenführer (immer die Nummer 1) mit einem @Einheitenname, hinter der eigentlichen Rollenbeschreibung versehen werden und das Rufzeichen gleichwertig benannt werden. 
+Ist dies geschehen, müssen nun die Sanitätsrechte und Reparaturrechte der einzelnen Einheiten festgelegt werden. Dabei bitte folgende Liste abarbeiten.
+
+* Alpha - zweiter Zugführer bekommt Sanitätsrechte (Normaler Arzt)
+* Bravo Zugführung - keine Rechte
+* je Bravo Gruppe - ein Sanitäter
+* je Charlie Gruppe - zwei Sanitäter
+* Delta wird in Mission geregelt
+* Hotel - alle Arzt
+* Golf - Alle Instandsetzer und Sprengmeister
+
+_Die Besserstellung von Sanitätern erfolgt in Rücksprache mit Hotel_
 
 https://github.com/asa-niki/asa_mission_template
 

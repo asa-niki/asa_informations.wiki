@@ -10,7 +10,11 @@ Wird die Mission genehmigt und wurde sich im Groben mit der Modpackververwaltung
 
 **Bundeswehr**
 
-* Missionsdatei in Arma 3 anlegen. (Benennung dabei beachten)
+* Missionsdatei in Arma 3 anlegen. (Benennung dabei beachten) (Einordnung und Sortierung in Github Ordner ist der [ASA Orderstruktur Github](https://github.com/asa-niki/asa_informations/wiki/Github-Einrichten#asa-nummernsystem-und-arbeitsweise) zu entnehmen.
+* Der Missionsname folgt dabei dem entsprechenden Beispielbild. 
+  asa_niki_16052025_scharlachrot_v3_1 (Kürzel_Missionsersteller_DatumderMission_Name_VersioninderKampagne_Arbeitsversion)
+![image](https://github.com/user-attachments/assets/10c8eef5-3a57-4ca8-a1a1-6e35d5634417)
+
 *
 https://github.com/asa-niki/asa_mission_template
 

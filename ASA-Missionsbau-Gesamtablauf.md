@@ -6,6 +6,15 @@ Die Missionsidee wird im Discord im entsprechenden Missionsbauchannel dem Missio
 
 ## Erster Missionsbau und Fertigstellung
 
+Wird die Mission genehmigt und wurde sich im Groben mit der Modpackververwaltung, Missionsbauleitung und der Projektleitung über die Mission und den zeitlichen Rahmen der Mission verständigt, so geht der Missionsbauer anschließend selbständig in den Missionsbau über. Er hat dabei nachfolgende Sachen für Bundeswehr Missionen und Star Wars Missionen in der Mission vorzunehmen. 
+
+**Bundeswehr**
+
+* Missionsdatei in Arma 3 anlegen. (Benennung dabei beachten)
+*
+https://github.com/asa-niki/asa_mission_template
+
+**Star Wars**
 ## Dokumentation
 
 ## Abnahme und Terminvergabe

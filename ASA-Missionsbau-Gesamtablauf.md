@@ -54,6 +54,8 @@ Ist dies geschehen, müssen nun die Sanitätsrechte und Reparaturrechte der einz
 
 _Die Besserstellung von Sanitätern erfolgt in Rücksprache mit Hotel_
 
+Das Fortify Tool (Verstärken), ist regulär über die Missionsvorlage aktiviert für Anpassungen mit der Vorlagenverwaltung in Verbindung setzen.
+
 https://github.com/asa-niki/asa_mission_template
 
 **Star Wars**

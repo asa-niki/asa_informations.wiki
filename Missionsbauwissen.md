@@ -11,3 +11,9 @@ https://www.youtube.com/watch?v=0qeCjKlF3tk
 ## Bilder auf Bildschirmen und Tafeln einfügen
 
 ## Objekte Vergrößern und Verkleinern (Skalierung)
+
+`[this, fix_crater, visual] call BIS_fnc_attachToRelative;`
+`this setObjectScale 10;`
+
+
+

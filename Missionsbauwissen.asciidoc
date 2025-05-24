@@ -1,0 +1,36 @@
+## Zusätzliche Modifikationen
+
+Um den Missionsbau einfacher zu gestalten, gibt es verschiedene Modifikationen, welche Optional durch einen Missionsbauer oder Zeus geladen werden können.
+Nachfolgend ist eine Liste dieser Mods angelegt und deren genaue Funktion.
+
+### Missionsbau
+* 
+
+### Zeus
+
+## Umgang mit Fehlermeldungen
+
+Kommt es innerhalb des Missionsbaus zu Fehlermeldungen und diese können nicht durch ein einfaches Neustarten und Neuladen der Mods (Benötigte + Optionale) gelöst werden, wird darum gebeten sich Hilfe zu suchen. !ES KANN DATEIVERLUST DROHEN!
+
+Fehlermeldungen können dabei in mehreren Formen auftreten. 
+
+## Missionen Zusammensetzen
+
+Arma 3 ermöglicht es Missionen "Zusammenzusetzen". Damit ist gemeint, dass mehrere Mission.sqm Dateien separat angelegt werden können und in einer integriert werden können. Dabei sind jedoch im Sinne der Übersichtlichkeit und Dateipflege einige Dinge zu beachten. 
+
+Fällt während des Missionsbaues auf, dass für eine Mission mehrere Missionsbauer gleichzeitig an der Mission arbeiten sollen, so muss bereits beim Erstellen der Mission eine entsprechende Struktur vorgesehen werden. 
+
+## ACE3 Slideshow
+
+https://www.youtube.com/watch?v=0qeCjKlF3tk
+
+## Bilder auf Bildschirmen und Tafeln einfügen
+
+## Objekte Vergrößern und Verkleinern (Skalierung)
+
+Um Objekte in Ihrer Skalierung zu verändern, müssen diese an ein Drittes Objekt "angehängt" werden. Dazu wird ein "Helipad (Unsichtbar) platziert und in eine der vier Ecken der Karte verschoben um es vor einem unabsichtlichen Löschen zu schützen.
+
+`[this, fix_crater, visual] call BIS_fnc_attachToRelative;`
+
+`this setObjectScale 10;`
+

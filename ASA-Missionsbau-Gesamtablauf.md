@@ -1,6 +1,7 @@
 ## Missionsidee und Konzeption
 
 Die Missionsidee wird im Discord im entsprechenden Missionsbauchannel dem Missionsteam, der Administration und Projektleitung präsentiert. Zur Präsentation gehören im Besten Fall die Karte/benötigte Mods, eine Missionsidee und der geplante Ablauf der Mission. 
+
 ![image](https://github.com/user-attachments/assets/77f09c45-8364-480a-bd11-cdf4acb2d973)
 ![image](https://github.com/user-attachments/assets/f6fc2287-5625-4f23-8273-6e7a33c8be6c)
 
@@ -25,6 +26,7 @@ Wird die Mission genehmigt und wurde sich im Groben mit der Modpackververwaltung
 ### Einrichtung Logistikmenü
 
 Auf der Karte ist ein Marker zu platzieren, der "Leer" oder "Empty" heißt. Dieser Marker bekommt folgende Variable `supplyCrateSpawn`.
+
 ![image](https://github.com/user-attachments/assets/b8607321-5dd6-4f60-bbf5-45b6a9d673b2)
 
 Nach dem Platzieren des Markers ist die Logibox auf einer WLP zu setzen (siehe hierzu Steam Workshop Composition). Diese erhalten dabei den folgenden Inhalt.

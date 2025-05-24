@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=0qeCjKlF3tk
 
 Verschiedene Objekte in Arma III haben die Möglichkeit auf diesen Bilder einzublenden. Entweder sind die Objekte explizit dafür vorgesehen oder aber es ist über Umwege möglich auf diesen Objekten die Textur zu ändern. 
 
-![image](https://github.com/user-attachments/assets/765c04f5-ae99-4313-8cf1-d751473f7913)
+![image](https://github.com/user-attachments/assets/537d5e47-ff08-4e5e-8572-3723b96f9c9a)
 
 Im Regelfall wird ein Bild im Ordner "images" im Missionsbauordner abgelegt und anschließend per Dateipfad auf die entsprechende Texturfläche projiziert. Es ist dabei darauf zu achten, dass es entweder .jpg oder aber .paa Dateien sind. Andere Dateiformate werden bei ASA im Missionsbau nicht verwendet.
 

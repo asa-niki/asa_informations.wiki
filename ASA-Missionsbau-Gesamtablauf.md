@@ -13,6 +13,7 @@ Wird die Mission genehmigt und wurde sich im Groben mit der Modpackververwaltung
 * Missionsdatei in Arma 3 anlegen. (Benennung dabei beachten) (Einordnung und Sortierung in Github Ordner ist der [ASA Orderstruktur Github](https://github.com/asa-niki/asa_informations/wiki/Github-Einrichten#asa-nummernsystem-und-arbeitsweise) zu entnehmen.
 * Der Missionsname folgt dabei dem entsprechenden Beispielbild. 
 > asa_niki_16052025_scharlachrot_v3_1 (Kürzel_Missionsersteller_DatumderMission_Name_VersioninderKampagne_Arbeitsversion)
+
 ![image](https://github.com/user-attachments/assets/10c8eef5-3a57-4ca8-a1a1-6e35d5634417)
 * Nach dem Abspeichern und Anlegen der Mission sind die folgenden Module in einer der Ecken der Karte zu platzieren.
 1. Require CBA
@@ -29,9 +30,11 @@ Auf der Karte ist ein Marker zu platzieren, der "Leer" oder "Empty" heißt. Dies
 Nach dem Platzieren des Markers ist die Logibox auf einer WLP zu setzen (siehe hierzu Steam Workshop Composition). Diese erhalten dabei den folgenden Inhalt.
 Variablenname `logibox`
 Init Feld `_logiMenu = this addAction["Access logistics Point", "gozLogiPoint\logisticpoint.sqf", [], 1.5, true, true, "", "true", 10]`
+
 ![image](https://github.com/user-attachments/assets/fad4d199-e4c3-4d1d-9fbf-ec419937c351)
 
 Der Respawn ist mit folgenden Einstellungen anzulegen und in der Nähe des Logistikpunktes zu platzieren.
+
 ![image](https://github.com/user-attachments/assets/68661dfa-ca5a-4d1e-99ae-d06a530517b2)
 
 Für das Platzieren des Arsenalmenüs ist über den Spawn ein Auslöser zu setzen, der den Variablenname `arsenalArea` erhält.

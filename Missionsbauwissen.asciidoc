@@ -26,6 +26,15 @@ https://www.youtube.com/watch?v=0qeCjKlF3tk
 
 ## Bilder auf Bildschirmen und Tafeln einfügen
 
+Verschiedene Objekte in Arma III haben die Möglichkeit auf diesen Bilder einzublenden. Entweder sind die Objekte explizit dafür vorgesehen oder aber es ist über Umwege möglich auf diesen Objekten die Textur zu ändern. 
+
+![image](https://github.com/user-attachments/assets/765c04f5-ae99-4313-8cf1-d751473f7913)
+
+Im Regelfall wird ein Bild im Ordner "images" im Missionsbauordner abgelegt und anschließend per Dateipfad auf die entsprechende Texturfläche projiziert. Es ist dabei darauf zu achten, dass es entweder .jpg oder aber .paa Dateien sind. Andere Dateiformate werden bei ASA im Missionsbau nicht verwendet.
+
+Für Videos ist dies nicht getestet.
+
+
 ## Objekte Vergrößern und Verkleinern (Skalierung)
 
 Um Objekte in Ihrer Skalierung zu verändern, müssen diese an ein Drittes Objekt "angehängt" werden. Dazu wird ein "Helipad (Unsichtbar) platziert und in eine der vier Ecken der Karte verschoben um es vor einem unabsichtlichen Löschen zu schützen.

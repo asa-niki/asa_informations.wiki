@@ -14,6 +14,8 @@ Kommt es innerhalb des Missionsbaus zu Fehlermeldungen und diese können nicht d
 
 Fehlermeldungen können dabei in mehreren Formen auftreten. 
 
+Sollten Fehlermeldungen Verhindern, dass eine Mission geladen werden kann, so bitte von der Fehlermeldung ein Foto machen und 
+
 ## Missionen Zusammensetzen
 
 Arma 3 ermöglicht es Missionen "Zusammenzusetzen". Damit ist gemeint, dass mehrere Mission.sqm Dateien separat angelegt werden können und in einer integriert werden können. Dabei sind jedoch im Sinne der Übersichtlichkeit und Dateipflege einige Dinge zu beachten. 

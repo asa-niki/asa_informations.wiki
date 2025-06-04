@@ -7,20 +7,20 @@
 
 Einheitenabkürzungen
 
-pl
-sl
-fl
-rifleman
-at
-mg
-mg2
-dm
-gl
-crew
-fj
-notsan
-notSanSL
-iSL
-ing
-sanC
-sanB
+* pl
+* sl
+* fl
+* rifleman
+* at
+* mg
+* mg2
+* dm
+* gl
+* crew
+* fj
+* notsan
+* notSanSL
+* iSL
+* ing
+* sanC
+* sanB

@@ -46,3 +46,9 @@ Um Objekte in Ihrer Skalierung zu verändern, müssen diese an ein Drittes Objek
 
 `this setObjectScale 10;`
 
+## aiSkillHandler.sqf
+
+aiSkillHandler.sqf
+(befindet sich direkt im Missionsordner)
+Wird über init.sqf ausgelöst
+Zum globalen setzen der KI-Fähigkeiten (über .sqf Konfiguriert)

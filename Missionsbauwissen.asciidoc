@@ -53,4 +53,14 @@ aiSkillHandler.sqf
 Wird über init.sqf ausgelöst
 Zum globalen setzen der KI-Fähigkeiten (über .sqf Konfiguriert)
 
-In Safe Sea 8
+In Safe Sea 8 - Ordner zu finden.
+
+##respawnVehicleWest
+
+Die benötigte SQF befindet sich in der Missionsvorlage, ist aber in der Init.sqf deaktiviert. 
+
+Ein Fahrzeug mit der Variable "respawnVehicleWest" versehen und in die Init dieses Fahrzeugs 
+
+[]execVM "scripts\respawnMarker.sqf" 
+
+eingeben. Das Respawnfahrzeug am besten Respawnbar machen.

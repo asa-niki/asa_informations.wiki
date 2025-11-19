@@ -64,3 +64,11 @@ Ein Fahrzeug mit der Variable "respawnVehicleWest" versehen und in die Init dies
 []execVM "scripts\respawnMarker.sqf" 
 
 eingeben. Das Respawnfahrzeug am besten Respawnbar machen.
+
+## Golf Logistikbox im Zeus einfügen.
+
+Falls Golf mal wieder auf unerklärlicher Weise die logibox verliert sind das die zwei Zeilen Code die ihr braucht. Platzier ein Huron Container und führt diesen Code dann in diesem aus. 
+
+
+`+logibox = _this;+`
+`+[] execVM "gozLogiPoint\logiScriptInit.sqf";+`

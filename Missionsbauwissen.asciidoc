@@ -72,3 +72,10 @@ Falls Golf mal wieder auf unerklärlicher Weise die logibox verliert sind das di
 
 `+logibox = _this;+`
 `+[] execVM "gozLogiPoint\logiScriptInit.sqf";+`
+
+## Video in Mission einfügen.
+
+Nach Anleitung vorgehen.
+Bitte einen Ordner "video" im Hauptverzeichnis anlegen. 
+
+https://www.youtube.com/watch?v=yMq-pKs-58c&t=38s 
